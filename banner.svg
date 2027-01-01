@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-label="Ahmed Abdeen Hamed, Ph.D. AI that shows its evidence: from text to rules to models to digital twins.">
+<rect width="1200" height="300" fill="#14171c"/>
+<rect x="56" y="76" width="44" height="4" fill="#d9a44a"/>
+<g font-family="Georgia, 'Times New Roman', serif">
+<text x="56" y="136" font-size="38" fill="#f4efe6">Ahmed Abdeen Hamed, Ph.D.</text>
+<text x="56" y="178" font-size="22" fill="#b9bec7">AI that shows its evidence, for disease</text>
+<text x="56" y="208" font-size="22" fill="#b9bec7">models and digital twins.</text>
+</g>
+<g stroke="#5d6570" stroke-width="2" stroke-dasharray="2 7" stroke-linecap="round">
+<path d="M716 140H768M856 140H908M996 140H1048"/></g>
+<g fill="none" stroke="#d9a44a" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M652 108h30l14 14v50h-44zM682 108v14h14M662 136h24M662 147h24M662 158h15"/>
+<path d="M790 118h-6v44h6M834 118h6v44h-6M798 140h26M816 132l8 8-8 8"/>
+<path d="M934 122L970 132M932 126L948 156M970 138L954 156"/>
+<circle cx="930" cy="120" r="7" fill="#14171c"/><circle cx="974" cy="134" r="7" fill="#14171c"/><circle cx="951" cy="162" r="7" fill="#14171c"/>
+<circle cx="1082" cy="122" r="11"/><path d="M1062 168c0-28 40-28 40 0"/>
+<g stroke-dasharray="3 5"><circle cx="1114" cy="122" r="11"/><path d="M1108 148c12-6 26 2 26 20"/></g>
+</g>
+<g font-family="Menlo, Consolas, monospace" font-size="15" fill="#b9bec7" text-anchor="middle">
+<text x="674" y="206">text</text><text x="812" y="206">rules</text><text x="952" y="206">model</text><text x="1098" y="206">digital twin</text></g>
+</svg>
