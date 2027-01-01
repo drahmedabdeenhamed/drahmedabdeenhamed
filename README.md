@@ -12,7 +12,7 @@
 </p>
 
 - 💼 Research Associate Professor, Biological Systems Engineering, and Responsible AI Lead, Institute of Agriculture and Natural Resources, [University of Nebraska–Lincoln](https://biochem.unl.edu/person/ahmed-abdeen-hamed/). Research Fellow, SUNY at Binghamton.
-- 🎓 Research areas: **agentic AI**, **Responsible AI**, **model verification**, knowledge graphs, digital twins, and drug repurposing.
+- 🎓 Research areas: **agentic AI**, **Responsible AI**, **model verification**, **reasoning**, knowledge graphs, digital twins, and drug repurposing.
 - 🧬 Current project: agentic verification of an ER-positive breast cancer model, the foundation of a digital twin for testing candidate drug combinations.
 - 💻 Currently building [ELURS](https://github.com/drahmedabdeenhamed/elurs), an AI-driven rule engine that shows the rule and the source sentence behind every answer.
 - 📄 Latest paper: [MarkerScout](https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2026.2016747), *Frontiers in Immunology*, 2026.
