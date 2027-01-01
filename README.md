@@ -25,4 +25,3 @@
 | [**ELURS**](https://github.com/drahmedabdeenhamed/elurs) | Infers Boolean regulatory rules from text and answers questions from those rules. |
 | [**Lit2Net**](https://github.com/drahmedabdeenhamed/lit2net-llm) | Uses a panel of large language models to turn literature extraction into evidence networks for combinatorial drug repurposing. |
 | [**xFakeSci**](https://github.com/drahmedabdeenhamed/xFakeSci) | Detects AI-generated fake scientific articles (*Scientific Reports*, 2024). |
-| [**NMGenAI**](https://github.com/drahmedabdeenhamed/NMGenAI) | Combines network medicine and generative AI to study drug repurposing for breast cancer. |
